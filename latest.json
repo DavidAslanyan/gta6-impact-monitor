@@ -1,183 +1,183 @@
 {
  "steam.top100.players": [
-  1796101500,
-  3944793
+  1796101800,
+  3943914
  ],
  "steam.top10.players": [
-  1796101500,
-  1863439
+  1796101800,
+  1869697
  ],
  "steam.app.tf2.players": [
-  1796101500,
+  1796101800,
   67725
  ],
  "steam.app.dota2.players": [
-  1796101500,
+  1796101800,
   417350
  ],
  "steam.app.cs2.players": [
-  1796101500,
-  447392
+  1796101800,
+  463753
  ],
  "steam.app.rust.players": [
-  1796101500,
+  1796101800,
   41602
  ],
  "steam.app.gta5.players": [
-  1796101500,
-  32582
+  1796101800,
+  33552
  ],
  "steam.app.pubg.players": [
-  1796101500,
+  1796101800,
   185484
  ],
  "steam.app.bg3.players": [
-  1796101500,
-  31012
+  1796101800,
+  29894
  ],
  "steam.app.apex.players": [
-  1796101500,
+  1796101800,
   72348
  ],
  "steam.app.rdr2.players": [
-  1796101500,
-  50329
+  1796101800,
+  49739
  ],
  "steam.app.marvel-rivals.players": [
-  1796101500,
+  1796101800,
   51649
  ],
  "roblox.top.players": [
-  1796101500,
-  4170729
+  1796101800,
+  4103534
  ],
  "roblox.top10.players": [
-  1796101500,
-  2207266
+  1796101800,
+  2153719
  ],
  "kick.top.viewers": [
-  1796101500,
-  795349
+  1796101800,
+  794769
  ],
  "kick.gta6.viewers": [
-  1796101500,
-  136454
+  1796101800,
+  135834
  ],
  "kick.gta5.viewers": [
-  1796101500,
-  63072
+  1796101800,
+  62528
  ],
  "kick.justchatting.viewers": [
-  1796101500,
-  208268
+  1796101800,
+  208832
  ],
  "kick.cs2.viewers": [
-  1796101500,
-  38869
+  1796101800,
+  37924
  ],
  "kick.gta6.share": [
-  1796101500,
-  17.156
+  1796101800,
+  17.091
  ],
  "bike.nyc.available": [
-  1796101500,
-  36404
+  1796101800,
+  36457
  ],
  "bike.nyc.docks": [
-  1796101500,
-  31088
+  1796101800,
+  31141
  ],
  "bike.toronto.available": [
-  1796101500,
-  7896
+  1796101800,
+  7900
  ],
  "bike.paris.available": [
-  1796101500,
-  20697
+  1796101800,
+  20695
  ],
  "bike.paris.docks": [
-  1796101500,
-  27313
+  1796101800,
+  27315
  ],
  "bike.london.available": [
-  1796101500,
-  8469
+  1796101800,
+  8468
  ],
  "traffic.nyc.speed_mph": [
-  1796101500,
-  38.45
+  1796101800,
+  34.27
  ],
  "footfall.melbourne.per_min": [
-  1796101500,
+  1796101800,
   455.2
  ],
  "status.psn.issues": [
-  1796101500,
+  1796101800,
   3
  ],
  "status.discord.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "status.twitch.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "status.epic.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "status.xbox.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "status.github.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "status.cloudflare.level": [
-  1796101500,
+  1796101800,
   1
  ],
  "appstore.us.playstation.rank": [
-  1796101500,
+  1796101800,
   201
  ],
  "appstore.us.xbox.rank": [
-  1796101500,
+  1796101800,
   201
  ],
  "appstore.us.twitch.rank": [
-  1796101500,
+  1796101800,
   201
  ],
  "appstore.us.discord.rank": [
-  1796101500,
+  1796101800,
   79
  ],
  "appstore.us.doordash.rank": [
-  1796101500,
+  1796101800,
   43
  ],
  "appstore.us.ubereats.rank": [
-  1796101500,
+  1796101800,
   201
  ],
  "live.bluesky.posts_per_sec": [
-  1796101500,
-  6.25
+  1796101800,
+  28.75
  ],
  "live.bluesky.gta_per_min": [
-  1796101500,
-  0
+  1796101800,
+  3
  ],
  "live.wiki.edits_per_sec": [
-  1796101500,
-  15.55
+  1796101800,
+  12.55
  ],
  "live.wiki.human_edits_per_sec": [
-  1796101500,
-  7.6
+  1796101800,
+  5.45
  ],
  "control.weather.london.temp_c": [
   1796101200,
@@ -289,11 +289,11 @@
  ],
  "dev.github.commits.hourly": [
   1796097600,
-  477306
+  479033
  ],
  "dev.github.prs.hourly": [
   1796097600,
-  56146
+  56130
  ],
  "crypto.btc.price": [
   1796097600,
@@ -364,8 +364,8 @@
   24479.208
  ],
  "mkt.nikkei.price": [
-  1796101200,
-  60443.24
+  1796101500,
+  60386.51
  ],
  "mkt.ftse.price": [
   1796060400,
@@ -380,63 +380,63 @@
   21.96
  ],
  "mkt.crude.price": [
-  1796101200,
-  83.71
+  1796101500,
+  83.74
  ],
  "mkt.gold.price": [
   1796098800,
   3628.7
  ],
  "mkt.nzdusd.price": [
-  1796101200,
-  0.5431
+  1796101500,
+  0.543
  ],
  "commute.london.tube_crowding_pct": [
-  1796101500,
+  1796101800,
   0.09
  ],
  "commute.melbourne.parking_occupied_pct": [
-  1796101500,
-  46.95
+  1796101800,
+  46.54
  ],
  "traffic.madrid.vehicles_per_hour": [
-  1796101500,
-  546383
+  1796101800,
+  489366
  ],
  "traffic.madrid.sensors": [
-  1796101500,
-  4891
+  1796101800,
+  3591
  ],
  "traffic.hongkong.speed_kmh": [
-  1796101500,
-  73.51
+  1796101800,
+  73.63
  ],
  "traffic.hongkong.volume": [
-  1796101500,
-  19298
+  1796101800,
+  19203
  ],
  "air.nyc.aircraft": [
-  1796101500,
+  1796101800,
   59
  ],
  "air.london.aircraft": [
-  1796101500,
+  1796101800,
   30
  ],
  "air.frankfurt.aircraft": [
-  1796101500,
-  69
+  1796101800,
+  60
  ],
  "air.tokyo.aircraft": [
-  1796101500,
+  1796101800,
   90
  ],
  "crypto.usdt.supply_usd": [
-  1796101500,
+  1796101800,
   183940397781
  ],
  "status.canvas.level": [
-  1796101500,
+  1796101800,
   0
  ],
  "radar.cisa_kev_added.daily": [
@@ -476,16 +476,16 @@
   1800
  ],
  "crypto.btc.mempool_tx": [
-  1796101500,
-  86010
+  1796101800,
+  84198
  ],
  "crypto.btc.fee_fastest_sat_vb": [
-  1796101500,
-  3
+  1796101800,
+  2
  ],
  "crypto.btc.tx_per_block": [
-  1796101500,
-  2565
+  1796101800,
+  2818
  ],
  "control.us.jobless_claims_nsa.weekly": [
   1794700800,
