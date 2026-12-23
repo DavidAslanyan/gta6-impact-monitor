@@ -1,11 +1,11 @@
 {
  "weather": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "grid-fr": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "npm": {
   "backfilled": true,
@@ -13,7 +13,7 @@
  },
  "grid-gb": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "fred": {
   "backfilled": true,
@@ -25,27 +25,27 @@
  },
  "wikipedia": {
   "backfilled": true,
-  "lastRun": 1798030532
+  "lastRun": 1798032374
  },
  "grid-au": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "grid-caiso": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "github-activity": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "crypto": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "markets": {
   "backfilled": true,
-  "lastRun": 1798032063
+  "lastRun": 1798032374
  },
  "cisa-kev": {
   "backfilled": true,
@@ -93,6 +93,6 @@
  },
  "city-incidents": {
   "backfilled": true,
-  "lastRun": 1798028720
+  "lastRun": 1798032374
  }
 }
